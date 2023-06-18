@@ -1,8 +1,8 @@
-## 🚩 About
+## 🖥️ About
 
 ## 📝 How to
 
-## 🖥️ Convention Rule
+## 📢 Convention Rule
 
 ## ⚠️ Penalty
 
