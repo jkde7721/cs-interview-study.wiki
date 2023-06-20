@@ -24,8 +24,9 @@
 
 ## 📢 Convention Rule
 - **Commit Convention**: 
-  - (create/update/delete): [(CS 과목명)] (학습 주제) ex. `create: [OS] 프로세스와 스레드`
-  - 각 학습 주제 별로 커밋 생성 ex. OS의 프로세스와 스레드
+  - (create/update/delete): [(CS 과목코드)] (학습 주제) ex. `create: [OS] 프로세스와 스레드`
+    - **CS 과목 코드**: 네트워크(`NW`), 운영체제(`OS`), 데이터베이스(`DB`), 자료구조(`DS`), 알고리즘(`AL`), 디자인패턴(`DP`)
+  - 각 학습 주제 별로 커밋 생성
 - **PR Convention**
   - [week1] (이름) 제출 ex. `[week1] 김다은 제출`
   - 각 주마다 1번만 PR
