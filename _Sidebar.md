@@ -2,7 +2,7 @@
 
 ### 📄 Docs
 
-- [\[AL\] 면접 질문 리스트](https://github.com/jkde7721/cs-interview-study/wiki/%5BAlgorithm%5D-%EB%A9%B4%EC%A0%91-%EC%A7%88%EB%AC%B8-%EB%A6%AC%EC%8A%A4%ED%8A%B8)
+- [\[AL\] 면접 질문 리스트](https://github.com/jkde7721/cs-interview-study/wiki/%5BAL%5D-%EB%A9%B4%EC%A0%91-%EC%A7%88%EB%AC%B8-%EB%A6%AC%EC%8A%A4%ED%8A%B8)
 - [\[DB\] 면접 질문 리스트](https://github.com/jkde7721/cs-interview-study/wiki/%5BDB%5D-%EB%A9%B4%EC%A0%91-%EC%A7%88%EB%AC%B8-%EB%A6%AC%EC%8A%A4%ED%8A%B8)
 - [\[DP\] 면접 질문 리스트](https://github.com/jkde7721/cs-interview-study/wiki/%5BDP%5D-%EB%A9%B4%EC%A0%91-%EC%A7%88%EB%AC%B8-%EB%A6%AC%EC%8A%A4%ED%8A%B8)
 - [\[DS\] 면접 질문 리스트](https://github.com/jkde7721/cs-interview-study/wiki/%5BDS%5D-%EB%A9%B4%EC%A0%91-%EC%A7%88%EB%AC%B8-%EB%A6%AC%EC%8A%A4%ED%8A%B8)
