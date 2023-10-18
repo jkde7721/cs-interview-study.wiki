@@ -25,3 +25,7 @@
 - Call by Value와 Call by Reference의 차이점에 대해 설명해주시고, Java에서는 어떤 전달 방식을 사용하는지 말씀해주세요.
 
 - Primitive type에 대해 설명해주시고 Wrapper Class는 무엇인지, 왜 사용하는지에 대해서 말씀해주세요.
+
+- String과 String Builder의 차이점에 대해 설명해주세요.
+
+- String을 new()로 생성하는 것과 literal로 생성하는 것의 차이점에 대해 설명해주세요.
