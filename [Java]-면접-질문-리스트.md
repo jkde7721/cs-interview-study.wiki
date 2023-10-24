@@ -30,7 +30,7 @@
 
 <hr/>
 
-- 자바 Collection Framework의 각 상위 인터페이스의 특징에 대해 간략히 설명해주세요.
+- 자바 Collection Framework의 각 상위 인터페이스(`List`, `Queue`, `Set`, `Map`)의 특징에 대해 간략히 설명해주세요.
 
 - Stream API의 특징과 연산 종류에 대해 설명해주세요.
 
