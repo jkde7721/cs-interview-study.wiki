@@ -30,7 +30,7 @@
 
 <hr/>
 
-(Collection Framework는 자료구조 내용과 겹치는 부분이 많아서 생략함.)
+- 자바 Collection Framework의 각 상위 인터페이스의 특징에 대해 간략히 설명해주세요.
 
 - Stream API의 특징과 연산 종류에 대해 설명해주세요.
 
